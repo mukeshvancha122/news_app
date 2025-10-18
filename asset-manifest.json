@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mukeshvancha122/news_app/static/css/main.b5307b6b.css",
+    "main.js": "/mukeshvancha122/news_app/static/js/main.bcde1a80.js",
+    "static/js/453.32250b38.chunk.js": "/mukeshvancha122/news_app/static/js/453.32250b38.chunk.js",
+    "index.html": "/mukeshvancha122/news_app/index.html",
+    "main.b5307b6b.css.map": "/mukeshvancha122/news_app/static/css/main.b5307b6b.css.map",
+    "main.bcde1a80.js.map": "/mukeshvancha122/news_app/static/js/main.bcde1a80.js.map",
+    "453.32250b38.chunk.js.map": "/mukeshvancha122/news_app/static/js/453.32250b38.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b5307b6b.css",
+    "static/js/main.bcde1a80.js"
+  ]
+}
